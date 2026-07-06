@@ -1,0 +1,120 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "A codelab app demonstrating drag-sortable grid and grouped notification list on wearable"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Main entry ability for how-to-build-grid-sort-list wearable app"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "how-to-build-grid-sort-list"
+    },
+    {
+      "name": "section_quick_settings",
+      "value": "Quick Settings"
+    },
+    {
+      "name": "section_notifications",
+      "value": "Notifications"
+    },
+    {
+      "name": "section_connectivity",
+      "value": "Connectivity"
+    },
+    {
+      "name": "section_quick_actions",
+      "value": "Quick Actions"
+    },
+    {
+      "name": "section_device",
+      "value": "Device"
+    },
+    {
+      "name": "group_today",
+      "value": "Today"
+    },
+    {
+      "name": "group_yesterday",
+      "value": "Yesterday"
+    },
+    {
+      "name": "group_this_week",
+      "value": "This Week"
+    },
+    {
+      "name": "wifi_label",
+      "value": "Wi-Fi"
+    },
+    {
+      "name": "bluetooth_label",
+      "value": "Bluetooth"
+    },
+    {
+      "name": "dnd_label",
+      "value": "Do Not Disturb"
+    },
+    {
+      "name": "airplane_label",
+      "value": "Airplane Mode"
+    },
+    {
+      "name": "flashlight_label",
+      "value": "Flashlight"
+    },
+    {
+      "name": "location_label",
+      "value": "Location"
+    },
+    {
+      "name": "hotspot_label",
+      "value": "Hotspot"
+    },
+    {
+      "name": "screen_record_label",
+      "value": "Screen Rec"
+    },
+    {
+      "name": "brightness_label",
+      "value": "Brightness"
+    },
+    {
+      "name": "sound_label",
+      "value": "Sound"
+    },
+    {
+      "name": "battery_label",
+      "value": "Battery"
+    },
+    {
+      "name": "rotation_label",
+      "value": "Rotation"
+    },
+    {
+      "name": "dark_mode_label",
+      "value": "Dark Mode"
+    },
+    {
+      "name": "font_label",
+      "value": "Font"
+    },
+    {
+      "name": "vibration_label",
+      "value": "Vibration"
+    },
+    {
+      "name": "nfc_label",
+      "value": "NFC"
+    },
+    {
+      "name": "toggle_on_label",
+      "value": "ON"
+    },
+    {
+      "name": "toggle_off_label",
+      "value": "OFF"
+    }
+  ]
+}
